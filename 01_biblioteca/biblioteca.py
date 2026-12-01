@@ -32,6 +32,22 @@ class Biblioteca:
                 return libro
         return None
 
+    def listar_disponibles(self):
+        disponibles = []
+        for libro in self.libros:
+            if libro._disponible == True:
+               disponibles.append(libro)
+        return disponibles
+
+    def prestar_por_titulo(self, titulo):
+        libro = self.buscar_por_titulo(titulo)
+        if libro is None:
+            return False
+        if libro.prestar() == True:
+            return False
+        return True
+
+
 
 # --- 3 · Pruebas obligatorias ---
 if __name__ == "__main__":
@@ -48,7 +64,7 @@ if __name__ == "__main__":
 
     # c. Busca un libro por su título, verifica que fue encontrado y muestra su información
     print("--- Prueba c: Búsqueda exitosa ---")
-    libro_encontrado = mi_biblioteca.buscar_por_titulo("1984")
+    libro_encontrado = mi_biblioteca.buscar_por_titulo("Drácula")
     if libro_encontrado is not None:
         print("Libro encontrado:", libro_encontrado.mostrar_info())
 
