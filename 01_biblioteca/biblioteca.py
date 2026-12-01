@@ -47,7 +47,7 @@ class Biblioteca:
             return False
         return True
 
-
+ 
 
 # --- 3 · Pruebas obligatorias ---
 if __name__ == "__main__":
