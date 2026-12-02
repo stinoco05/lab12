@@ -87,4 +87,5 @@ if __name__ == "__main__":
     # g. Busca un título inexistente y comprueba que se obtiene None
     print("\n--- Prueba g: Búsqueda de título inexistente ---")
     libro_inexistente = mi_biblioteca.buscar_por_titulo("Orgullo y prejuicio")
-    print("Resultado de búsqueda inexistente:", libro_inexistente)
+    print("Resultado de búsqueda inexistente:", libro_inexistente) 
+    
